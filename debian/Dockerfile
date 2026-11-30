@@ -1,4 +1,4 @@
-FROM debian:trixie-20261020 AS base
+FROM debian:trixie-20261123 AS base
 
 ARG BUILD_VARIANT=Release
 ARG SANITIZER=off
